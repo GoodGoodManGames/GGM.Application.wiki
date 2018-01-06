@@ -23,7 +23,7 @@ GGMApplication.Run(
 
 등록된 Config파일은 Dictionary<string, string>으로서 관리된다. 이후 Context가 객채를 생성할때 ConfigAttribute가 적용된 프로퍼티가 있다면 해당 프로퍼티에 적용된 Key값으로 Value를 불러온 뒤 설정값을 적용시킨다.
 
-```
+```csharp
 // TestController
 [Managed(ManagedType.Singleton)]
 public class TestController
